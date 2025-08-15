@@ -1,0 +1,101 @@
+{
+  "major_institutions": [
+    {
+      "name": "Berkshire Hathaway Inc",
+      "cik": "0001067983",
+      "ticker": "BRK.B",
+      "description": "Warren Buffett's investment company",
+      "aum_billions": 259,
+      "holdings_count": 36,
+      "notable_for": ["Value investing", "Long-term holdings", "Concentrated portfolio"]
+    },
+    {
+      "name": "BlackRock Inc",
+      "cik": "0001364742", 
+      "ticker": "BLK",
+      "description": "World's largest asset manager",
+      "aum_billions": 10000,
+      "holdings_count": 4000,
+      "notable_for": ["ETF provider", "Index investing", "ESG focus"]
+    },
+    {
+      "name": "Vanguard Group Inc",
+      "cik": "0000102909",
+      "ticker": "VTI",
+      "description": "Second largest asset manager",
+      "aum_billions": 5530,
+      "holdings_count": 4280,
+      "notable_for": ["Low-cost investing", "Index funds", "Mutual funds"]
+    },
+    {
+      "name": "State Street Corp",
+      "cik": "0000093751",
+      "ticker": "STT",
+      "description": "Global financial services company",
+      "aum_billions": 4000,
+      "holdings_count": 3500,
+      "notable_for": ["SPDR ETFs", "Institutional services"]
+    },
+    {
+      "name": "JPMorgan Chase & Co",
+      "cik": "0000019617",
+      "ticker": "JPM", 
+      "description": "Large US investment bank",
+      "aum_billions": 3500,
+      "holdings_count": 2500,
+      "notable_for": ["Investment banking", "Active management"]
+    },
+    {
+      "name": "Bank of America Corp",
+      "cik": "0000070858",
+      "ticker": "BAC",
+      "description": "Major US commercial bank",
+      "aum_billions": 2500,
+      "holdings_count": 2000,
+      "notable_for": ["Merrill Lynch", "Wealth management"]
+    },
+    {
+      "name": "Goldman Sachs Group Inc",
+      "cik": "0000886982",
+      "ticker": "GS",
+      "description": "Investment banking giant",
+      "aum_billions": 2000,
+      "holdings_count": 1800,
+      "notable_for": ["Investment banking", "Trading", "Asset management"]
+    },
+    {
+      "name": "Morgan Stanley",
+      "cik": "0000895421",
+      "ticker": "MS",
+      "description": "Global investment bank",
+      "aum_billions": 1800,
+      "holdings_count": 1600,
+      "notable_for": ["Wealth management", "Investment banking"]
+    },
+    {
+      "name": "Fidelity Management & Research Company",
+      "cik": "0000315066",
+      "ticker": "FMR",
+      "description": "Large mutual fund company",
+      "aum_billions": 1500,
+      "holdings_count": 2200,
+      "notable_for": ["Active mutual funds", "401k services"]
+    },
+    {
+      "name": "Capital Research & Management Co",
+      "cik": "0000919574",
+      "ticker": "CRMC",
+      "description": "Investment management firm",
+      "aum_billions": 1200,
+      "holdings_count": 1000,
+      "notable_for": ["American Funds", "Active management"]
+    }
+  ],
+  "monitoring_settings": {
+    "check_frequency_minutes": 30,
+    "min_position_value_threshold": 10000000,
+    "significant_change_threshold_percent": 25,
+    "new_position_alert_threshold": 100000000,
+    "major_exit_alert_threshold": 100000000
+  }
+}

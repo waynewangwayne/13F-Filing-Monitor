@@ -1,0 +1,26 @@
+# 13F Filing Monitor Requirements
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.0
+schedule>=1.2.0
+
+# Database
+sqlite3  # Built into Python
+
+# Optional email support
+smtplib  # Built into Python
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.0.0

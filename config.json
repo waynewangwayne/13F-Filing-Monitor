@@ -1,0 +1,58 @@
+{
+  "sec_edgar": {
+    "base_url": "https://data.sec.gov",
+    "rate_limit_per_second": 10,
+    "user_agent": "13F-Monitor contact@example.com"
+  },
+  "monitoring": {
+    "check_frequency_minutes": 30,
+    "institutions_file": "institutions.json",
+    "max_concurrent_requests": 5
+  },
+  "analysis": {
+    "significant_change_threshold": 25.0,
+    "min_position_value": 10000000,
+    "new_position_alert_threshold": 100000000,
+    "major_exit_alert_threshold": 100000000
+  },
+  "price_data": {
+    "primary_source": "yahoo_finance",
+    "fallback_sources": ["alpha_vantage"],
+    "api_keys": {
+      "alpha_vantage": null
+    }
+  },
+  "reporting": {
+    "currency_format": "USD",
+    "large_position_threshold": 100000000,
+    "significant_change_threshold": 25.0,
+    "include_price_analysis": true
+  },
+  "notifications": {
+    "email_enabled": false,
+    "email_smtp_server": "smtp.gmail.com",
+    "email_smtp_port": 587,
+    "email_username": "",
+    "email_password": "",
+    "email_recipients": [],
+    "webhook_enabled": false,
+    "webhook_url": "",
+    "webhook_secret": "",
+    "slack_enabled": false,
+    "slack_webhook_url": "",
+    "discord_enabled": false,
+    "discord_webhook_url": "",
+    "file_output_enabled": true,
+    "file_output_directory": "./reports/"
+  },
+  "database": {
+    "path": "13f_monitor.db",
+    "cleanup_days": 90
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "13f_monitor.log",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  }
+}
